@@ -51,6 +51,10 @@ python src/log_stats.py           # bütün log, terminaldan işə salınmalar d
 
 Backfill-dən sonra cədvəldə 6 sensor × 7 gün = **42 sətir** var. Upsert əlavə edilməzdən əvvəl eyni yoxlamada `COUNT(*)` 6-dan 12-yə qalxmışdı.
 
+Backfill-dən sonra 2026-11-03 terminaldan yenə iki dəfə işə salınıb, say hər dəfə 42 qalıb:
+
+![Eyni gün iki dəfə, COUNT(*) = 42](screenshots/01-idempotency.png)
+
 ## 5. Gold nəticələri
 
 PM2.5 > 35 olan saatların ən çox sayı **8-dir** və dörd (sensor, gün) cütündə təkrarlanır:
@@ -119,7 +123,20 @@ Bərabərlikdə maksimum PM2.5-ə baxsaq, birinci yerdə **S48-3, 2026-11-01** g
 - **`jq`:** `jq '.items | length'` ilə sonuncu səhifədə 4, ondan sonrakında 0 sətir olduğu Python yazmadan göründü.
 - **Mock API-nin kodu:** data `ID + tarix`-dən yaranır, ona görə eyni gün həmişə eyni datanı verir, xətalar isə hər dəfə təsadüfidir.
 
-## 7. İşə salmaq
+## 7. Airflow
+
+DAG: [`week4_2026201135`](dags/week4_2026201135.py)
+
+**Qraf görünüşü**
+![extract, transform, load](screenshots/02-airflow-graph.png)
+
+**Backfill: 7 uğurlu run**
+![7 uğurlu run](screenshots/03-airflow-runs.png)
+
+**2026-11-01 `extract` taskının logu**
+![Task logu](screenshots/04-airflow-task-log.png)
+
+## 8. İşə salmaq
 
 ```bash
 python mock_api_w4.py 2026201135          # 1-ci terminal

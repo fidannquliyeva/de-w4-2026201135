@@ -129,3 +129,65 @@
 2026-12-20 19:42:05,511 INFO source=airflow EXTRACT day=2026-11-07 pages=8 rows=144
 2026-12-20 19:42:07,970 INFO source=airflow TRANSFORM day=2026-11-07 silver_rows=144 gold_rows=6
 2026-12-20 19:42:10,966 INFO source=airflow LOAD day=2026-11-07 rows=6 table_count=42
+2026-12-20 19:44:50,170 INFO source=cli REQUEST day=2026-11-03 page=1 attempt=1 status=503
+2026-12-20 19:44:50,171 WARNING source=cli RETRY day=2026-11-03 page=1 next_attempt=2 reason=503 wait=0.26
+2026-12-20 19:44:50,441 INFO source=cli REQUEST day=2026-11-03 page=1 attempt=2 status=200
+2026-12-20 19:44:50,446 INFO source=cli REQUEST day=2026-11-03 page=2 attempt=1 status=503
+2026-12-20 19:44:50,446 WARNING source=cli RETRY day=2026-11-03 page=2 next_attempt=2 reason=503 wait=0.00
+2026-12-20 19:44:50,453 INFO source=cli REQUEST day=2026-11-03 page=2 attempt=2 status=200
+2026-12-20 19:44:50,457 INFO source=cli REQUEST day=2026-11-03 page=3 attempt=1 status=200
+2026-12-20 19:44:50,460 INFO source=cli REQUEST day=2026-11-03 page=4 attempt=1 status=200
+2026-12-20 19:44:50,463 INFO source=cli REQUEST day=2026-11-03 page=5 attempt=1 status=200
+2026-12-20 19:44:50,466 INFO source=cli REQUEST day=2026-11-03 page=6 attempt=1 status=200
+2026-12-20 19:44:50,468 INFO source=cli REQUEST day=2026-11-03 page=7 attempt=1 status=200
+2026-12-20 19:44:50,471 INFO source=cli REQUEST day=2026-11-03 page=8 attempt=1 status=200
+2026-12-20 19:44:50,473 INFO source=cli EXTRACT day=2026-11-03 pages=8 rows=144
+2026-12-20 19:44:50,793 INFO source=cli TRANSFORM day=2026-11-03 silver_rows=144 gold_rows=6
+2026-12-20 19:44:50,869 INFO source=cli LOAD day=2026-11-03 rows=6 table_count=42
+2026-12-20 19:45:05,237 INFO source=cli REQUEST day=2026-11-03 page=1 attempt=1 status=200
+2026-12-20 19:45:05,239 INFO source=cli REQUEST day=2026-11-03 page=2 attempt=1 status=200
+2026-12-20 19:45:05,241 INFO source=cli REQUEST day=2026-11-03 page=3 attempt=1 status=429
+2026-12-20 19:45:05,241 WARNING source=cli RETRY day=2026-11-03 page=3 next_attempt=2 reason=429 wait=2.07
+2026-12-20 19:45:07,325 INFO source=cli REQUEST day=2026-11-03 page=3 attempt=2 status=200
+2026-12-20 19:45:07,330 INFO source=cli REQUEST day=2026-11-03 page=4 attempt=1 status=200
+2026-12-20 19:45:07,333 INFO source=cli REQUEST day=2026-11-03 page=5 attempt=1 status=200
+2026-12-20 19:45:07,336 INFO source=cli REQUEST day=2026-11-03 page=6 attempt=1 status=200
+2026-12-20 19:45:07,338 INFO source=cli REQUEST day=2026-11-03 page=7 attempt=1 status=200
+2026-12-20 19:45:07,340 INFO source=cli REQUEST day=2026-11-03 page=8 attempt=1 status=200
+2026-12-20 19:45:07,342 INFO source=cli EXTRACT day=2026-11-03 pages=8 rows=144
+2026-12-20 19:45:07,397 INFO source=cli TRANSFORM day=2026-11-03 silver_rows=144 gold_rows=6
+2026-12-20 19:45:07,482 INFO source=cli LOAD day=2026-11-03 rows=6 table_count=42
+2026-12-20 19:46:55,704 INFO source=cli REQUEST day=2026-11-03 page=1 attempt=1 status=200
+2026-12-20 19:46:55,707 INFO source=cli REQUEST day=2026-11-03 page=2 attempt=1 status=200
+2026-12-20 19:46:55,708 INFO source=cli REQUEST day=2026-11-03 page=3 attempt=1 status=200
+2026-12-20 19:46:55,710 INFO source=cli REQUEST day=2026-11-03 page=4 attempt=1 status=429
+2026-12-20 19:46:55,710 WARNING source=cli RETRY day=2026-11-03 page=4 next_attempt=2 reason=429 wait=2.17
+2026-12-20 19:46:57,887 INFO source=cli REQUEST day=2026-11-03 page=4 attempt=2 status=503
+2026-12-20 19:46:57,887 WARNING source=cli RETRY day=2026-11-03 page=4 next_attempt=3 reason=503 wait=0.15
+2026-12-20 19:46:58,046 INFO source=cli REQUEST day=2026-11-03 page=4 attempt=3 status=200
+2026-12-20 19:46:58,051 INFO source=cli REQUEST day=2026-11-03 page=5 attempt=1 status=200
+2026-12-20 19:46:58,054 INFO source=cli REQUEST day=2026-11-03 page=6 attempt=1 status=429
+2026-12-20 19:46:58,054 WARNING source=cli RETRY day=2026-11-03 page=6 next_attempt=2 reason=429 wait=2.03
+2026-12-20 19:47:00,101 INFO source=cli REQUEST day=2026-11-03 page=6 attempt=2 status=200
+2026-12-20 19:47:00,105 INFO source=cli REQUEST day=2026-11-03 page=7 attempt=1 status=200
+2026-12-20 19:47:00,109 INFO source=cli REQUEST day=2026-11-03 page=8 attempt=1 status=429
+2026-12-20 19:47:00,109 WARNING source=cli RETRY day=2026-11-03 page=8 next_attempt=2 reason=429 wait=2.22
+2026-12-20 19:47:02,345 INFO source=cli REQUEST day=2026-11-03 page=8 attempt=2 status=200
+2026-12-20 19:47:02,349 INFO source=cli EXTRACT day=2026-11-03 pages=8 rows=144
+2026-12-20 19:47:02,664 INFO source=cli TRANSFORM day=2026-11-03 silver_rows=144 gold_rows=6
+2026-12-20 19:47:02,735 INFO source=cli LOAD day=2026-11-03 rows=6 table_count=42
+2026-12-20 19:47:28,449 INFO source=cli REQUEST day=2026-11-03 page=1 attempt=1 status=200
+2026-12-20 19:47:28,451 INFO source=cli REQUEST day=2026-11-03 page=2 attempt=1 status=503
+2026-12-20 19:47:28,451 WARNING source=cli RETRY day=2026-11-03 page=2 next_attempt=2 reason=503 wait=0.44
+2026-12-20 19:47:28,908 INFO source=cli REQUEST day=2026-11-03 page=2 attempt=2 status=503
+2026-12-20 19:47:28,908 WARNING source=cli RETRY day=2026-11-03 page=2 next_attempt=3 reason=503 wait=0.15
+2026-12-20 19:47:29,069 INFO source=cli REQUEST day=2026-11-03 page=2 attempt=3 status=200
+2026-12-20 19:47:29,074 INFO source=cli REQUEST day=2026-11-03 page=3 attempt=1 status=200
+2026-12-20 19:47:29,078 INFO source=cli REQUEST day=2026-11-03 page=4 attempt=1 status=200
+2026-12-20 19:47:29,081 INFO source=cli REQUEST day=2026-11-03 page=5 attempt=1 status=200
+2026-12-20 19:47:29,084 INFO source=cli REQUEST day=2026-11-03 page=6 attempt=1 status=200
+2026-12-20 19:47:29,086 INFO source=cli REQUEST day=2026-11-03 page=7 attempt=1 status=200
+2026-12-20 19:47:29,089 INFO source=cli REQUEST day=2026-11-03 page=8 attempt=1 status=200
+2026-12-20 19:47:29,091 INFO source=cli EXTRACT day=2026-11-03 pages=8 rows=144
+2026-12-20 19:47:29,154 INFO source=cli TRANSFORM day=2026-11-03 silver_rows=144 gold_rows=6
+2026-12-20 19:47:29,206 INFO source=cli LOAD day=2026-11-03 rows=6 table_count=42
