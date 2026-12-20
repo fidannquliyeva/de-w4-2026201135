@@ -119,9 +119,15 @@ Bərabərlikdə maksimum PM2.5-ə baxsaq, birinci yerdə **S48-3, 2026-11-01** g
 
 ## 6. Sınanan alətlər
 
-- **`curl -i`:** 429 cavabında `Retry-After: 2` başlığının gəldiyini, 503-də isə belə başlıq olmadığını göstərdi.
-- **`jq`:** `jq '.items | length'` ilə sonuncu səhifədə 4, ondan sonrakında 0 sətir olduğu Python yazmadan göründü.
-- **Mock API-nin kodu:** data `ID + tarix`-dən yaranır, ona görə eyni gün həmişə eyni datanı verir, xətalar isə hər dəfə təsadüfidir.
+**`curl -i`** ilə 20 sorğu göndərdim: 18 dəfə 200, 1 dəfə 503 və 1 dəfə 429 (`Retry-After: 2` ilə) gəldi.
+
+> 429 o deməkdir ki, çox sayda sorğu göndərilib və sistem limit qoyub. 503 isə serverin müvəqqəti olaraq sorğulara cavab verə bilməməsidir.
+
+**`jq`** ilə 8-ci səhifənin sətirlərini saydım: 4.
+
+> Ümumi 144 sətir var. İlk 7 səhifədə 140 sətir yerləşir, ona görə sonuncu 8-ci səhifədə cəmi 4 sətir qalır.
+
+![curl və jq nəticəsi](screenshots/06-curl-jq.png)
 
 ## 7. Airflow
 
