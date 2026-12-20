@@ -4,7 +4,8 @@ import shutil
 
 import requests
 
-from config import API_URL, BRONZE, PER_PAGE, TIMEOUT, get_logger
+from config import API_URL, BRONZE, PER_PAGE, get_logger
+from retry import get_with_retry
 
 log = get_logger()
 
@@ -12,10 +13,7 @@ log = get_logger()
 def fetch_page(session, day, page):
     """Bir səhifəni gətirir."""
     params = {"date": day, "page": page, "per_page": PER_PAGE}
-    response = session.get(API_URL, params=params, timeout=TIMEOUT)
-    log.info("REQUEST day=%s page=%s status=%s", day, page, response.status_code)
-    response.raise_for_status()
-    return response.json()
+    return get_with_retry(session, API_URL, params).json()
 
 
 def iter_pages(session, day):
