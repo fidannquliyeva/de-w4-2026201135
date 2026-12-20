@@ -1,0 +1,131 @@
+2026-12-20 19:40:28,241 INFO source=cli REQUEST day=2026-11-03 page=1 attempt=1 status=200
+2026-12-20 19:40:28,243 INFO source=cli REQUEST day=2026-11-03 page=2 attempt=1 status=200
+2026-12-20 19:40:28,245 INFO source=cli REQUEST day=2026-11-03 page=3 attempt=1 status=200
+2026-12-20 19:40:28,246 INFO source=cli REQUEST day=2026-11-03 page=4 attempt=1 status=200
+2026-12-20 19:40:28,248 INFO source=cli REQUEST day=2026-11-03 page=5 attempt=1 status=200
+2026-12-20 19:40:28,249 INFO source=cli REQUEST day=2026-11-03 page=6 attempt=1 status=503
+2026-12-20 19:40:28,249 WARNING source=cli RETRY day=2026-11-03 page=6 next_attempt=2 reason=503 wait=0.13
+2026-12-20 19:40:28,393 INFO source=cli REQUEST day=2026-11-03 page=6 attempt=2 status=200
+2026-12-20 19:40:28,399 INFO source=cli REQUEST day=2026-11-03 page=7 attempt=1 status=200
+2026-12-20 19:40:28,402 INFO source=cli REQUEST day=2026-11-03 page=8 attempt=1 status=200
+2026-12-20 19:40:28,402 INFO source=cli EXTRACT day=2026-11-03 pages=8 rows=144
+2026-12-20 19:40:28,491 INFO source=cli TRANSFORM day=2026-11-03 silver_rows=144 gold_rows=6
+2026-12-20 19:40:28,607 INFO source=cli LOAD day=2026-11-03 rows=6 table_count=6
+2026-12-20 19:40:29,443 INFO source=cli REQUEST day=2026-11-03 page=1 attempt=1 status=200
+2026-12-20 19:40:29,445 INFO source=cli REQUEST day=2026-11-03 page=2 attempt=1 status=200
+2026-12-20 19:40:29,447 INFO source=cli REQUEST day=2026-11-03 page=3 attempt=1 status=200
+2026-12-20 19:40:29,448 INFO source=cli REQUEST day=2026-11-03 page=4 attempt=1 status=503
+2026-12-20 19:40:29,448 WARNING source=cli RETRY day=2026-11-03 page=4 next_attempt=2 reason=503 wait=0.40
+2026-12-20 19:40:29,855 INFO source=cli REQUEST day=2026-11-03 page=4 attempt=2 status=200
+2026-12-20 19:40:29,861 INFO source=cli REQUEST day=2026-11-03 page=5 attempt=1 status=200
+2026-12-20 19:40:29,866 INFO source=cli REQUEST day=2026-11-03 page=6 attempt=1 status=200
+2026-12-20 19:40:29,870 INFO source=cli REQUEST day=2026-11-03 page=7 attempt=1 status=503
+2026-12-20 19:40:29,870 WARNING source=cli RETRY day=2026-11-03 page=7 next_attempt=2 reason=503 wait=0.03
+2026-12-20 19:40:29,905 INFO source=cli REQUEST day=2026-11-03 page=7 attempt=2 status=429
+2026-12-20 19:40:29,906 WARNING source=cli RETRY day=2026-11-03 page=7 next_attempt=3 reason=429 wait=2.91
+2026-12-20 19:40:32,832 INFO source=cli REQUEST day=2026-11-03 page=7 attempt=3 status=200
+2026-12-20 19:40:32,836 INFO source=cli REQUEST day=2026-11-03 page=8 attempt=1 status=429
+2026-12-20 19:40:32,836 WARNING source=cli RETRY day=2026-11-03 page=8 next_attempt=2 reason=429 wait=2.21
+2026-12-20 19:40:35,063 INFO source=cli REQUEST day=2026-11-03 page=8 attempt=2 status=200
+2026-12-20 19:40:35,067 INFO source=cli EXTRACT day=2026-11-03 pages=8 rows=144
+2026-12-20 19:40:35,151 INFO source=cli TRANSFORM day=2026-11-03 silver_rows=144 gold_rows=6
+2026-12-20 19:40:35,212 INFO source=cli LOAD day=2026-11-03 rows=6 table_count=6
+2026-12-20 19:41:03,519 INFO source=airflow REQUEST day=2026-11-01 page=1 attempt=1 status=503
+2026-12-20 19:41:03,520 WARNING source=airflow RETRY day=2026-11-01 page=1 next_attempt=2 reason=503 wait=0.20
+2026-12-20 19:41:03,728 INFO source=airflow REQUEST day=2026-11-01 page=1 attempt=2 status=200
+2026-12-20 19:41:03,734 INFO source=airflow REQUEST day=2026-11-01 page=2 attempt=1 status=200
+2026-12-20 19:41:03,736 INFO source=airflow REQUEST day=2026-11-01 page=3 attempt=1 status=200
+2026-12-20 19:41:03,739 INFO source=airflow REQUEST day=2026-11-01 page=4 attempt=1 status=200
+2026-12-20 19:41:03,741 INFO source=airflow REQUEST day=2026-11-01 page=5 attempt=1 status=200
+2026-12-20 19:41:03,743 INFO source=airflow REQUEST day=2026-11-01 page=6 attempt=1 status=429
+2026-12-20 19:41:03,743 WARNING source=airflow RETRY day=2026-11-01 page=6 next_attempt=2 reason=429 wait=2.10
+2026-12-20 19:41:05,854 INFO source=airflow REQUEST day=2026-11-01 page=6 attempt=2 status=200
+2026-12-20 19:41:05,858 INFO source=airflow REQUEST day=2026-11-01 page=7 attempt=1 status=200
+2026-12-20 19:41:05,860 INFO source=airflow REQUEST day=2026-11-01 page=8 attempt=1 status=503
+2026-12-20 19:41:05,861 WARNING source=airflow RETRY day=2026-11-01 page=8 next_attempt=2 reason=503 wait=0.25
+2026-12-20 19:41:06,116 INFO source=airflow REQUEST day=2026-11-01 page=8 attempt=2 status=429
+2026-12-20 19:41:06,117 WARNING source=airflow RETRY day=2026-11-01 page=8 next_attempt=3 reason=429 wait=2.76
+2026-12-20 19:41:08,883 INFO source=airflow REQUEST day=2026-11-01 page=8 attempt=3 status=200
+2026-12-20 19:41:08,885 INFO source=airflow EXTRACT day=2026-11-01 pages=8 rows=144
+2026-12-20 19:41:12,175 INFO source=airflow TRANSFORM day=2026-11-01 silver_rows=144 gold_rows=6
+2026-12-20 19:41:15,088 INFO source=airflow LOAD day=2026-11-01 rows=6 table_count=12
+2026-12-20 19:41:18,478 INFO source=airflow REQUEST day=2026-11-02 page=1 attempt=1 status=200
+2026-12-20 19:41:18,480 INFO source=airflow REQUEST day=2026-11-02 page=2 attempt=1 status=200
+2026-12-20 19:41:18,481 INFO source=airflow REQUEST day=2026-11-02 page=3 attempt=1 status=200
+2026-12-20 19:41:18,483 INFO source=airflow REQUEST day=2026-11-02 page=4 attempt=1 status=200
+2026-12-20 19:41:18,484 INFO source=airflow REQUEST day=2026-11-02 page=5 attempt=1 status=200
+2026-12-20 19:41:18,486 INFO source=airflow REQUEST day=2026-11-02 page=6 attempt=1 status=200
+2026-12-20 19:41:18,487 INFO source=airflow REQUEST day=2026-11-02 page=7 attempt=1 status=200
+2026-12-20 19:41:18,488 INFO source=airflow REQUEST day=2026-11-02 page=8 attempt=1 status=200
+2026-12-20 19:41:18,489 INFO source=airflow EXTRACT day=2026-11-02 pages=8 rows=144
+2026-12-20 19:41:20,664 INFO source=airflow TRANSFORM day=2026-11-02 silver_rows=144 gold_rows=6
+2026-12-20 19:41:23,871 INFO source=airflow LOAD day=2026-11-02 rows=6 table_count=18
+2026-12-20 19:41:27,230 INFO source=airflow REQUEST day=2026-11-03 page=1 attempt=1 status=200
+2026-12-20 19:41:27,233 INFO source=airflow REQUEST day=2026-11-03 page=2 attempt=1 status=200
+2026-12-20 19:41:27,235 INFO source=airflow REQUEST day=2026-11-03 page=3 attempt=1 status=503
+2026-12-20 19:41:27,235 WARNING source=airflow RETRY day=2026-11-03 page=3 next_attempt=2 reason=503 wait=0.38
+2026-12-20 19:41:27,631 INFO source=airflow REQUEST day=2026-11-03 page=3 attempt=2 status=200
+2026-12-20 19:41:27,636 INFO source=airflow REQUEST day=2026-11-03 page=4 attempt=1 status=200
+2026-12-20 19:41:27,639 INFO source=airflow REQUEST day=2026-11-03 page=5 attempt=1 status=200
+2026-12-20 19:41:27,641 INFO source=airflow REQUEST day=2026-11-03 page=6 attempt=1 status=200
+2026-12-20 19:41:27,644 INFO source=airflow REQUEST day=2026-11-03 page=7 attempt=1 status=200
+2026-12-20 19:41:27,646 INFO source=airflow REQUEST day=2026-11-03 page=8 attempt=1 status=200
+2026-12-20 19:41:27,649 INFO source=airflow EXTRACT day=2026-11-03 pages=8 rows=144
+2026-12-20 19:41:29,905 INFO source=airflow TRANSFORM day=2026-11-03 silver_rows=144 gold_rows=6
+2026-12-20 19:41:32,751 INFO source=airflow LOAD day=2026-11-03 rows=6 table_count=18
+2026-12-20 19:41:35,177 INFO source=airflow REQUEST day=2026-11-04 page=1 attempt=1 status=429
+2026-12-20 19:41:35,177 WARNING source=airflow RETRY day=2026-11-04 page=1 next_attempt=2 reason=429 wait=2.24
+2026-12-20 19:41:37,432 INFO source=airflow REQUEST day=2026-11-04 page=1 attempt=2 status=200
+2026-12-20 19:41:37,434 INFO source=airflow REQUEST day=2026-11-04 page=2 attempt=1 status=200
+2026-12-20 19:41:37,436 INFO source=airflow REQUEST day=2026-11-04 page=3 attempt=1 status=200
+2026-12-20 19:41:37,438 INFO source=airflow REQUEST day=2026-11-04 page=4 attempt=1 status=200
+2026-12-20 19:41:37,439 INFO source=airflow REQUEST day=2026-11-04 page=5 attempt=1 status=200
+2026-12-20 19:41:37,441 INFO source=airflow REQUEST day=2026-11-04 page=6 attempt=1 status=200
+2026-12-20 19:41:37,442 INFO source=airflow REQUEST day=2026-11-04 page=7 attempt=1 status=200
+2026-12-20 19:41:37,444 INFO source=airflow REQUEST day=2026-11-04 page=8 attempt=1 status=200
+2026-12-20 19:41:37,444 INFO source=airflow EXTRACT day=2026-11-04 pages=8 rows=144
+2026-12-20 19:41:39,941 INFO source=airflow TRANSFORM day=2026-11-04 silver_rows=144 gold_rows=6
+2026-12-20 19:41:42,811 INFO source=airflow LOAD day=2026-11-04 rows=6 table_count=24
+2026-12-20 19:41:45,155 INFO source=airflow REQUEST day=2026-11-05 page=1 attempt=1 status=200
+2026-12-20 19:41:45,157 INFO source=airflow REQUEST day=2026-11-05 page=2 attempt=1 status=200
+2026-12-20 19:41:45,159 INFO source=airflow REQUEST day=2026-11-05 page=3 attempt=1 status=200
+2026-12-20 19:41:45,161 INFO source=airflow REQUEST day=2026-11-05 page=4 attempt=1 status=429
+2026-12-20 19:41:45,161 WARNING source=airflow RETRY day=2026-11-05 page=4 next_attempt=2 reason=429 wait=2.15
+2026-12-20 19:41:47,322 INFO source=airflow REQUEST day=2026-11-05 page=4 attempt=2 status=200
+2026-12-20 19:41:47,326 INFO source=airflow REQUEST day=2026-11-05 page=5 attempt=1 status=200
+2026-12-20 19:41:47,329 INFO source=airflow REQUEST day=2026-11-05 page=6 attempt=1 status=200
+2026-12-20 19:41:47,332 INFO source=airflow REQUEST day=2026-11-05 page=7 attempt=1 status=200
+2026-12-20 19:41:47,335 INFO source=airflow REQUEST day=2026-11-05 page=8 attempt=1 status=503
+2026-12-20 19:41:47,335 WARNING source=airflow RETRY day=2026-11-05 page=8 next_attempt=2 reason=503 wait=0.01
+2026-12-20 19:41:47,347 INFO source=airflow REQUEST day=2026-11-05 page=8 attempt=2 status=429
+2026-12-20 19:41:47,347 WARNING source=airflow RETRY day=2026-11-05 page=8 next_attempt=3 reason=429 wait=2.21
+2026-12-20 19:41:49,562 INFO source=airflow REQUEST day=2026-11-05 page=8 attempt=3 status=200
+2026-12-20 19:41:49,564 INFO source=airflow EXTRACT day=2026-11-05 pages=8 rows=144
+2026-12-20 19:41:51,848 INFO source=airflow TRANSFORM day=2026-11-05 silver_rows=144 gold_rows=6
+2026-12-20 19:41:54,959 INFO source=airflow LOAD day=2026-11-05 rows=6 table_count=30
+2026-12-20 19:41:58,352 INFO source=airflow REQUEST day=2026-11-06 page=1 attempt=1 status=200
+2026-12-20 19:41:58,354 INFO source=airflow REQUEST day=2026-11-06 page=2 attempt=1 status=200
+2026-12-20 19:41:58,356 INFO source=airflow REQUEST day=2026-11-06 page=3 attempt=1 status=200
+2026-12-20 19:41:58,357 INFO source=airflow REQUEST day=2026-11-06 page=4 attempt=1 status=503
+2026-12-20 19:41:58,357 WARNING source=airflow RETRY day=2026-11-06 page=4 next_attempt=2 reason=503 wait=0.05
+2026-12-20 19:41:58,415 INFO source=airflow REQUEST day=2026-11-06 page=4 attempt=2 status=200
+2026-12-20 19:41:58,417 INFO source=airflow REQUEST day=2026-11-06 page=5 attempt=1 status=200
+2026-12-20 19:41:58,419 INFO source=airflow REQUEST day=2026-11-06 page=6 attempt=1 status=200
+2026-12-20 19:41:58,420 INFO source=airflow REQUEST day=2026-11-06 page=7 attempt=1 status=200
+2026-12-20 19:41:58,422 INFO source=airflow REQUEST day=2026-11-06 page=8 attempt=1 status=200
+2026-12-20 19:41:58,422 INFO source=airflow EXTRACT day=2026-11-06 pages=8 rows=144
+2026-12-20 19:42:00,631 INFO source=airflow TRANSFORM day=2026-11-06 silver_rows=144 gold_rows=6
+2026-12-20 19:42:02,921 INFO source=airflow LOAD day=2026-11-06 rows=6 table_count=36
+2026-12-20 19:42:05,332 INFO source=airflow REQUEST day=2026-11-07 page=1 attempt=1 status=503
+2026-12-20 19:42:05,332 WARNING source=airflow RETRY day=2026-11-07 page=1 next_attempt=2 reason=503 wait=0.15
+2026-12-20 19:42:05,492 INFO source=airflow REQUEST day=2026-11-07 page=1 attempt=2 status=200
+2026-12-20 19:42:05,496 INFO source=airflow REQUEST day=2026-11-07 page=2 attempt=1 status=200
+2026-12-20 19:42:05,498 INFO source=airflow REQUEST day=2026-11-07 page=3 attempt=1 status=200
+2026-12-20 19:42:05,500 INFO source=airflow REQUEST day=2026-11-07 page=4 attempt=1 status=200
+2026-12-20 19:42:05,502 INFO source=airflow REQUEST day=2026-11-07 page=5 attempt=1 status=200
+2026-12-20 19:42:05,505 INFO source=airflow REQUEST day=2026-11-07 page=6 attempt=1 status=200
+2026-12-20 19:42:05,507 INFO source=airflow REQUEST day=2026-11-07 page=7 attempt=1 status=200
+2026-12-20 19:42:05,510 INFO source=airflow REQUEST day=2026-11-07 page=8 attempt=1 status=200
+2026-12-20 19:42:05,511 INFO source=airflow EXTRACT day=2026-11-07 pages=8 rows=144
+2026-12-20 19:42:07,970 INFO source=airflow TRANSFORM day=2026-11-07 silver_rows=144 gold_rows=6
+2026-12-20 19:42:10,966 INFO source=airflow LOAD day=2026-11-07 rows=6 table_count=42
