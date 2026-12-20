@@ -136,7 +136,15 @@ DAG: [`week4_2026201135`](dags/week4_2026201135.py)
 **2026-11-01 `extract` taskının logu**
 ![Task logu](screenshots/04-airflow-task-log.png)
 
-## 8. İşə salmaq
+## 8. Mənim təcrübəm: retry sayını azaltmaq
+
+`src/retry.py`-də `MAX_ATTEMPTS`-i müvəqqəti 6-dan 2-yə endirdim və 2026-11-03 gününü 10 dəfə işə saldım. 8 run uğurlu oldu, 2 run dayandı (`logs/pipeline.log`-da `GAVE_UP` sətirləri).
+
+> Retry sayını 6-dan 2-yə endirəndən sonra pipeline daha tez dayandı. Page 7 və page 2-də 503 xətası yarandı və 2 cəhddən sonra sorğular dayandırıldı. Nəticədə bazadakı məlumat sayı dəyişmədi və 42 olaraq qaldı.
+
+![2 cəhdlə 10 run](screenshots/05-retry-experiment.png)
+
+## 9. İşə salmaq
 
 ```bash
 python mock_api_w4.py 2026201135          # 1-ci terminal

@@ -14,6 +14,7 @@
 - Fərdi API üçün öz tələbə ID-mi və tapşırığın fayllarını verdim.
 - Pipeline-ı terminalda 2026-11-03 üçün özüm təkrar-təkrar işə saldım və `COUNT(*)`-un 42 qaldığını yoxladım (`screenshots/01`).
 - Airflow-da DAG-ın qrafını, backfill-in 7 uğurlu run-ını və `extract` taskının logunu özüm açıb yoxladım (`screenshots/02`–`04`).
+- Retry təcrübəsini özüm apardım: `MAX_ATTEMPTS`-i 6-dan 2-yə endirdim, pipeline-ı 10 dəfə işə saldım və nəticəni öz sözlərimlə yazdım (`REPORT.md`, 8-ci bölmə; Claude yalnız yazılışı düzəldib).
 
 ## Qeyd
 
