@@ -1,0 +1,14 @@
+.venv/
+.python/
+.tools/
+.airflow/
+.env
+__pycache__/
+.pytest_cache/
+.DS_Store
+/*.jpg
+/*.pdf
+# Data server-dən yenidən alına bilir
+/bronze/
+/silver/
+/gold/

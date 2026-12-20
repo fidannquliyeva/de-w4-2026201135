@@ -1,0 +1,5 @@
+apache-airflow==3.4.1
+pandas
+pyarrow
+requests
+pytest
